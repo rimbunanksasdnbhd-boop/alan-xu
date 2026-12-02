@@ -44,7 +44,7 @@
       el.textContent = '0';
       const tick = now => {
         const p = Math.max(0, Math.min(1, (now - t0) / dur));
-        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US');
         if (p < 1) requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);
